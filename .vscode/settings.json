@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/crm_project/.venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/crm_project"
+    ],
+    "python.analysis.typeCheckingMode": "basic"
+}
