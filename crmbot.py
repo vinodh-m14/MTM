@@ -37,11 +37,11 @@ from dotenv import load_dotenv  # type: ignore
 load_dotenv(os.path.join(ROOT, ".env"))
 
 # Hardcoded OpenRouter API Key
-api_key = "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"
+API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=api_key,
+    api_key=API_KEY,
 )
 
 FREE_MODELS = [
